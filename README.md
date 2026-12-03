@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Mahad Ahmad
+Mahad Ahmad
 
 > Full-stack engineer
 
@@ -12,7 +12,7 @@
 
 </div>
 
-## Evidence
+Evidence
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=mahadahmad16&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205544615%3Fu%3D2a95fa3df35b2ef73e5c12e25d705ce2c7de1171%26v%3D4" alt="mahadahmad16 stats visual" />
@@ -20,14 +20,14 @@
 
 <p><code>146 contributions</code> · <code>1 day streak</code></p>
 
-## Methods and tools
+Methods and tools
 
 - **JavaScript** · 55%
 - **CSS** · 29%
 - **HTML** · 14%
 - **TypeScript** · 2%
 
-## Research notes
+Research notes
 
 <details open>
 <summary><b>profile.manifest</b></summary>
@@ -41,7 +41,7 @@ repositories: 24
 
 </details>
 
-## Experiments
+Experiments
 
 - **[mahadahmad16](https://github.com/mahadahmad16/mahadahmad16)** — Featured public work · ⭐ 0
 - **[Task-Flow](https://github.com/mahadahmad16/Task-Flow)** — Add new tasks with a title and description. Mark tasks as completed. Edit and delete tasks. Filter tasks by All, Pending, and Completed. Save tasks in localStorage so they remain after refreshing. Create a clean, responsive interface. · ⭐ 0
@@ -50,7 +50,7 @@ repositories: 24
 - **[collaborative-code-editor](https://github.com/mahadahmad16/collaborative-code-editor)** — A Collaborative Code Editor where multiple users are editing the same file. Real-time synchronization, Rooms, Code execution, User authentication. · ⭐ 0
 - **[Portfolio](https://github.com/mahadahmad16/Portfolio)** — My Portfolio :) · ⭐ 0
 
-## Compare notes
+Compare notes
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/social?username=mahadahmad16&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205544615%3Fu%3D2a95fa3df35b2ef73e5c12e25d705ce2c7de1171%26v%3D4" alt="mahadahmad16 social visual" />
