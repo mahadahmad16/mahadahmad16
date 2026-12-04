@@ -1,4 +1,3 @@
-I
 
 <div align="center">
 
@@ -56,4 +55,4 @@ Compare notes
   <img src="https://www.gitskins.com/api/section/social?username=mahadahmad16&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205544615%3Fu%3D2a95fa3df35b2ef73e5c12e25d705ce2c7de1171%26v%3D4" alt="mahadahmad16 social visual" />
 </p>
 
-<a href="https://github.com/mahadahmad16">GitHub</a> · <a href="https://portfolio-mahad-ahmad.vercel.app/">Portfolio</a>
+<a href="https://github.com/mahadahmad16">GitHub</a> · <a href="https://portfolio-mahad-ahmad.vercel.app/">Portfolio</a> · <a href="in/mahad-ahmad-4a19b32a7">LinkedIn</a> 
