@@ -3,7 +3,7 @@
 
 Mahad Ahmad
 
-> Full-stack engineer
+Full-stack engineer || UI/UX Designer
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mahadahmad16"><img src="https://www.gitskins.com/api/section/hero?username=mahadahmad16&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F205544615%3Fu%3D2a95fa3df35b2ef73e5c12e25d705ce2c7de1171%26v%3D4" alt="mahadahmad16 hero visual" /></a>
